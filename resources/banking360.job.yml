@@ -8,13 +8,12 @@ resources:
         on_failure:
           - gotobuy0@gmail.com
           
-      trigger:
-        pause_status: UNPAUSED
-        file_arrival:
-          url: abfss://raw@banking360nakul.dfs.core.windows.net/incremental/
-          min_time_between_triggers_seconds: 900
-          wait_after_last_change_seconds: 120
-
+      triggers:
+        - pause_status: UNPAUSED
+          file_arrival:
+            url: abfss://raw@banking360nakul.dfs.core.windows.net/incremental/
+            min_time_between_triggers_seconds: 900
+            wait_after_last_change_seconds: 120
       tasks:
         - task_key: bronze_ingestion
           notebook_task:
