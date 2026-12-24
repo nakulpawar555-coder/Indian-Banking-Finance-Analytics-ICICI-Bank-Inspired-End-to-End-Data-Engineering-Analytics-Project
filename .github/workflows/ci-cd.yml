@@ -1,0 +1,61 @@
+name: Banking360 CI-CD
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'notebooks/**'
+      - 'resources/**'
+      - 'databricks.yml'
+      - '.github/workflows/ci-cd.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: banking360-production
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: CI - Validate Bundle
+    runs-on: ubuntu-latest
+
+    env:
+      DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Databricks CLI
+        uses: databricks/setup-cli@main
+
+      - name: Validate bundle
+        run: databricks bundle validate -t prod
+
+  deploy:
+    name: CD - Deploy Bundle
+    needs: validate
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+
+    env:
+      DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Databricks CLI
+        uses: databricks/setup-cli@main
+
+      - name: Verify existing deployment
+        run: |
+          databricks bundle summary -t prod > bundle-summary.txt
+          grep -q '243904743915769' bundle-summary.txt
+
+      - name: Deploy bundle
+        run: databricks bundle deploy -t prod
