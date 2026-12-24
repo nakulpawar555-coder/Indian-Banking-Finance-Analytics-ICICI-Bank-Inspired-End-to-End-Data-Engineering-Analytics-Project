@@ -1,0 +1,8 @@
+bundle:
+  name: banking360
+
+targets:
+  prod:
+    mode: production
+    workspace:
+      host: https://adb-7405609951231463.3.azuredatabricks.net
