@@ -1,0 +1,16 @@
+dataset,original_raw_rows,original_clean_rows
+accounts,15005,15000
+branches,100,100
+credit_card_transactions,100053,100000
+credit_cards,7501,7500
+customers,10002,10000
+employees,1000,1000
+general_insurance,3000,3000
+life_insurance,4000,4000
+loan_applications,8001,8000
+loan_repayments,150081,150000
+loan_risk_history,180097,180000
+loans,5001,5000
+mutual_funds,5001,5000
+transactions,200109,200000
+upi_transactions,100053,100000

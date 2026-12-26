@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1070" viewBox="0 0 1600 1070"><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L8 4.5L0 9Z" fill="#10243D"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1070" rx="0" fill="#F2F4F7"/>
+<rect x="0" y="0" width="1600" height="158" rx="0" fill="#10243D"/>
+<rect x="44" y="30" width="5" height="96" rx="0" fill="#C5A368"/>
+<text x="65" y="48" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#C5A368" text-anchor="start">BANKING360   /   DATA ENGINEERING &amp; ANALYTICS</text>
+<text x="65" y="98" font-family="DejaVu Sans, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" text-anchor="start">Cloud architecture</text>
+<text x="65" y="132" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#CFD8E3" text-anchor="start">Azure storage → Databricks lakehouse → Azure SQL → Power BI Desktop</text>
+<text x="1556" y="50" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#C5A368" text-anchor="end">01 / 04</text>
+<rect x="44" y="201" width="328" height="142" rx="15" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<rect x="44" y="201" width="6" height="142" rx="3" fill="#10243D"/>
+<text x="64" y="235" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#10243D" text-anchor="start">Source data</text>
+<text x="64" y="267" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">15 synthetic banking CSVs</text>
+<text x="64" y="293" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Initial load + incremental batches</text>
+<text x="64" y="327" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#32634C" text-anchor="start">IMPLEMENTED</text>
+<rect x="410" y="201" width="340" height="142" rx="15" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<rect x="410" y="201" width="6" height="142" rx="3" fill="#10243D"/>
+<text x="430" y="235" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#10243D" text-anchor="start">Azure Data Lake Storage</text>
+<text x="430" y="267" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">ADLS Gen2 • raw container</text>
+<text x="430" y="293" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Watched incremental directory</text>
+<text x="430" y="327" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#32634C" text-anchor="start">IMPLEMENTED</text>
+<polyline points="372,272 410,272" fill="none" stroke="#10243D" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="44" y="388" width="1080" height="385" rx="18" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<text x="70" y="425" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#10243D" text-anchor="start">Azure Databricks</text>
+<text x="1097" y="425" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="end">Serverless compute  /  Lakeflow Jobs</text>
+<rect x="70" y="442" width="1028" height="44" rx="8" fill="#F7F1E7"/>
+<text x="84" y="470" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">Unity Catalog  •  Access connector managed identity  •  external location &amp; storage credential</text>
+<polyline points="580,343 580,388" fill="none" stroke="#10243D" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="594" y="370" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">File arrival</text>
+<rect x="70" y="508" width="320" height="152" rx="15" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<rect x="70" y="508" width="6" height="152" rx="3" fill="#10243D"/>
+<text x="90" y="542" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#10243D" text-anchor="start">Bronze</text>
+<text x="90" y="574" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Raw Delta tables</text>
+<text x="90" y="600" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Auto Loader checkpoints</text>
+<text x="90" y="644" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#32634C" text-anchor="start">IMPLEMENTED</text>
+<polyline points="390,584 418,584" fill="none" stroke="#10243D" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="418" y="508" width="320" height="152" rx="15" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<rect x="418" y="508" width="6" height="152" rx="3" fill="#10243D"/>
+<text x="438" y="542" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#10243D" text-anchor="start">Silver</text>
+<text x="438" y="574" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Cleaned Delta tables</text>
+<text x="438" y="600" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Keys, types, duplicates</text>
+<text x="438" y="644" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#32634C" text-anchor="start">IMPLEMENTED</text>
+<polyline points="738,584 766,584" fill="none" stroke="#10243D" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="766" y="508" width="320" height="152" rx="15" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<rect x="766" y="508" width="6" height="152" rx="3" fill="#10243D"/>
+<text x="786" y="542" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#10243D" text-anchor="start">Gold</text>
+<text x="786" y="574" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">18 business tables</text>
+<text x="786" y="600" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Facts, dimensions, aggregates</text>
+<text x="786" y="644" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#32634C" text-anchor="start">IMPLEMENTED</text>
+<rect x="415" y="681" width="330" height="73" rx="15" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<rect x="415" y="681" width="6" height="73" rx="3" fill="#10243D"/>
+<text x="435" y="715" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#10243D" text-anchor="start">Quarantine</text>
+<text x="435" y="747" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Invalid rows retained</text>
+<polyline points="576,660 576,681" fill="none" stroke="#10243D" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1156" y="388" width="400" height="166" rx="15" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<rect x="1156" y="388" width="6" height="166" rx="3" fill="#10243D"/>
+<text x="1176" y="422" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#10243D" text-anchor="start">Azure SQL Database</text>
+<text x="1176" y="454" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">18 published Gold tables</text>
+<text x="1176" y="480" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">+ pipeline_volume_audit</text>
+<text x="1176" y="506" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">JDBC / SQL Server connector</text>
+<text x="1176" y="538" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#32634C" text-anchor="start">IMPLEMENTED</text>
+<polyline points="1086,584 1140,584 1140,470 1156,470" fill="none" stroke="#10243D" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1156" y="604" width="400" height="169" rx="15" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<rect x="1156" y="604" width="6" height="169" rx="3" fill="#10243D"/>
+<text x="1176" y="638" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#10243D" text-anchor="start">Power BI Desktop</text>
+<text x="1176" y="670" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Import mode • 12 model tables</text>
+<text x="1176" y="696" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">10 pages • 103 measures</text>
+<text x="1176" y="722" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Home → Refresh after job succeeds</text>
+<text x="1176" y="757" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#32634C" text-anchor="start">MANUAL REFRESH</text>
+<polyline points="1356,554 1356,604" fill="none" stroke="#10243D" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="790" y="194" width="334" height="154" rx="15" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<rect x="790" y="194" width="6" height="154" rx="3" fill="#10243D"/>
+<text x="810" y="228" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#10243D" text-anchor="start">GitHub &amp; bundles</text>
+<text x="810" y="260" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Code versioned in GitHub</text>
+<text x="810" y="286" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Bundle validation / deploy run</text>
+<text x="810" y="312" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">CI/CD workflow unresolved</text>
+<text x="810" y="332" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#32634C" text-anchor="start">MANUAL DEPLOYMENT</text>
+<polyline points="960,348 960,388" fill="none" stroke="#10243D" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<rect x="1156" y="194" width="400" height="154" rx="15" fill="#FFFFFF" stroke="#C5A368" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="1156" y="194" width="6" height="154" rx="3" fill="#C5A368"/>
+<text x="1176" y="228" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#10243D" text-anchor="start">Power BI Service</text>
+<text x="1176" y="260" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Publishing and API refresh</text>
+<text x="1176" y="286" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#536579" text-anchor="start">Prepared, deferred by user</text>
+<text x="1176" y="332" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#8B682C" text-anchor="start">DEFERRED</text>
+<polyline points="1356,348 1356,388" fill="none" stroke="#10243D" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<rect x="44" y="810" width="1512" height="175" rx="16" fill="#10243D"/>
+<text x="68" y="846" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">Confirmed baseline   •   before Batch 003</text>
+<text x="68" y="901" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#C5A368" text-anchor="start">789,024</text>
+<text x="68" y="928" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="start">Bronze rows</text>
+<text x="449" y="901" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#C5A368" text-anchor="start">788,620</text>
+<text x="449" y="928" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="start">Silver rows</text>
+<text x="830" y="901" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#C5A368" text-anchor="start">404</text>
+<text x="830" y="928" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="start">Excluded rows</text>
+<text x="1211" y="901" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#C5A368" text-anchor="start">200,020</text>
+<text x="1211" y="928" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="start">Bank transactions</text>
+<text x="68" y="965" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#CFD8E3" text-anchor="start">Six-task job deployed. Batch 003 uploaded; full automatic run still awaiting verification.</text>
+<polyline points="44,1024 1556,1024" fill="none" stroke="#DCE3EA" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="44" y="1051" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">Solid modules = implemented   •   dashed lines = manual deployment or deferred integration</text>
+<text x="1556" y="1051" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="end">NAKUL PAWAR  /  SYNTHETIC DATA PORTFOLIO</text></svg>

@@ -1,0 +1,14 @@
+{
+  "name": "Banking Light",
+  "dataColors": [
+    "#F48139",
+    "#A83B1D",
+    "#FFC56D",
+    "#7B9FB1",
+    "#DB795B",
+    "#45738B"
+  ],
+  "foreground": "#253448",
+  "background": "#FFFFFF",
+  "tableAccent": "#EF7023"
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.5.0/schema.json",
+  "themeCollection": {
+    "customTheme": {
+      "name": "Light.json",
+      "reportVersionAtImport": {
+        "visual": "1.8.95",
+        "report": "2.0.95",
+        "page": "1.3.95"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Light.json",
+          "path": "Light.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "page0.png",
+          "path": "page0.png",
+          "type": "Image"
+        },
+        {
+          "name": "page1.png",
+          "path": "page1.png",
+          "type": "Image"
+        },
+        {
+          "name": "page2.png",
+          "path": "page2.png",
+          "type": "Image"
+        },
+        {
+          "name": "page3.png",
+          "path": "page3.png",
+          "type": "Image"
+        },
+        {
+          "name": "page4.png",
+          "path": "page4.png",
+          "type": "Image"
+        },
+        {
+          "name": "page5.png",
+          "path": "page5.png",
+          "type": "Image"
+        },
+        {
+          "name": "page6.png",
+          "path": "page6.png",
+          "type": "Image"
+        },
+        {
+          "name": "page7.png",
+          "path": "page7.png",
+          "type": "Image"
+        },
+        {
+          "name": "page8.png",
+          "path": "page8.png",
+          "type": "Image"
+        },
+        {
+          "name": "page9.png",
+          "path": "page9.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useEnhancedTooltips": false
+  },
+  "linguisticSchemaSyncVersion": 2
+}

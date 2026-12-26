@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Banking360"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "222c31c5-290c-450e-a2bc-ac14709c3c15"
+  }
+}

@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="1230" viewBox="0 0 2120 1230"><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L8 4.5L0 9Z" fill="#10243D"/></marker></defs>
+<rect x="0" y="0" width="2120" height="1230" rx="0" fill="#F2F4F7"/>
+<rect x="0" y="0" width="2120" height="158" rx="0" fill="#10243D"/>
+<rect x="44" y="30" width="5" height="96" rx="0" fill="#C5A368"/>
+<text x="65" y="48" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#C5A368" text-anchor="start">BANKING360   /   DATA ENGINEERING &amp; ANALYTICS</text>
+<text x="65" y="98" font-family="DejaVu Sans, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" text-anchor="start">Banking source ER model</text>
+<text x="65" y="132" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#CFD8E3" text-anchor="start">15 entities  •  34 checked reference keys  •  relationship matrix of the original cleaned CSV schema</text>
+<text x="2076" y="50" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#C5A368" text-anchor="end">03 / 04</text>
+<text x="44" y="190" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#536579" text-anchor="start">CHILD ENTITY / PRIMARY KEY</text>
+<text x="454" y="190" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#536579" text-anchor="start">PARENT ENTITY / REFERENCED PRIMARY KEY</text>
+<rect x="454" y="209" width="198" height="81" rx="9" fill="#10243D"/>
+<text x="464" y="237" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">branches</text>
+<text x="464" y="263" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#C5A368" text-anchor="start">branch_id</text>
+<rect x="656" y="209" width="198" height="81" rx="9" fill="#10243D"/>
+<text x="666" y="237" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">employees</text>
+<text x="666" y="263" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#C5A368" text-anchor="start">employee_id</text>
+<rect x="858" y="209" width="198" height="81" rx="9" fill="#10243D"/>
+<text x="868" y="237" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">customers</text>
+<text x="868" y="263" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#C5A368" text-anchor="start">customer_id</text>
+<rect x="1060" y="209" width="198" height="81" rx="9" fill="#10243D"/>
+<text x="1070" y="237" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">accounts</text>
+<text x="1070" y="263" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#C5A368" text-anchor="start">account_id</text>
+<rect x="1262" y="209" width="198" height="81" rx="9" fill="#10243D"/>
+<text x="1272" y="237" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">transactions</text>
+<text x="1272" y="263" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#C5A368" text-anchor="start">transaction_id</text>
+<rect x="1464" y="209" width="198" height="81" rx="9" fill="#10243D"/>
+<text x="1474" y="237" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">credit_cards</text>
+<text x="1474" y="263" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#C5A368" text-anchor="start">card_id</text>
+<rect x="1666" y="209" width="198" height="81" rx="9" fill="#10243D"/>
+<text x="1676" y="237" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">loan_applications</text>
+<text x="1676" y="263" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#C5A368" text-anchor="start">application_id</text>
+<rect x="1868" y="209" width="198" height="81" rx="9" fill="#10243D"/>
+<text x="1878" y="237" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">loans</text>
+<text x="1878" y="263" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#C5A368" text-anchor="start">loan_id</text>
+<rect x="44" y="296" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="316" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">branches</text>
+<text x="56" y="338" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK branch_id</text>
+<rect x="454" y="296" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="656" y="296" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="665" y="316" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">branch_manager_id</text>
+<text x="665" y="336" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..1</text>
+<rect x="858" y="296" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1060" y="296" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1262" y="296" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1464" y="296" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1666" y="296" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1868" y="296" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="44" y="351" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="371" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">employees</text>
+<text x="56" y="393" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK employee_id</text>
+<rect x="454" y="351" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="463" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">branch_id</text>
+<text x="463" y="391" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="656" y="351" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="665" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">manager_id</text>
+<text x="665" y="391" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<text x="846" y="391" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" fill="#536579" text-anchor="end">NULL ✓</text>
+<rect x="858" y="351" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1060" y="351" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1262" y="351" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1464" y="351" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1666" y="351" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1868" y="351" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="44" y="406" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="426" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">customers</text>
+<text x="56" y="448" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK customer_id</text>
+<rect x="454" y="406" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="463" y="426" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">branch_id</text>
+<text x="463" y="446" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="656" y="406" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="858" y="406" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1060" y="406" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1262" y="406" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1464" y="406" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1666" y="406" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1868" y="406" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="44" y="461" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="481" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">accounts</text>
+<text x="56" y="503" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK account_id</text>
+<rect x="454" y="461" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="463" y="481" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">branch_id</text>
+<text x="463" y="501" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="656" y="461" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="858" y="461" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="481" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="501" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="1060" y="461" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1262" y="461" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1464" y="461" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1666" y="461" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1868" y="461" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="44" y="516" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="536" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">transactions</text>
+<text x="56" y="558" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK transaction_id</text>
+<rect x="454" y="516" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="656" y="516" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="858" y="516" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="536" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="556" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="1060" y="516" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="1069" y="536" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">account_id</text>
+<text x="1069" y="556" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="1262" y="516" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1464" y="516" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1666" y="516" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1868" y="516" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="44" y="571" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="591" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">upi_transactions</text>
+<text x="56" y="613" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK upi_transaction_id</text>
+<rect x="454" y="571" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="656" y="571" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="858" y="571" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="591" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="611" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="1060" y="571" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="1069" y="591" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">account_id</text>
+<text x="1069" y="611" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="1262" y="571" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="1271" y="591" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">transaction_id</text>
+<text x="1271" y="611" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..1</text>
+<rect x="1464" y="571" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1666" y="571" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1868" y="571" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="44" y="626" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="646" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">credit_cards</text>
+<text x="56" y="668" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK card_id</text>
+<rect x="454" y="626" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="463" y="646" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">branch_id</text>
+<text x="463" y="666" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="656" y="626" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="858" y="626" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="646" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="666" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..1</text>
+<rect x="1060" y="626" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1262" y="626" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1464" y="626" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1666" y="626" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1868" y="626" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="44" y="681" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="701" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">credit_card_transactions</text>
+<text x="56" y="723" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK card_transaction_id</text>
+<rect x="454" y="681" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="656" y="681" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="858" y="681" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="701" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="721" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="1060" y="681" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1262" y="681" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1464" y="681" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="1473" y="701" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">card_id</text>
+<text x="1473" y="721" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="1666" y="681" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1868" y="681" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="44" y="736" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="756" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">loan_applications</text>
+<text x="56" y="778" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK application_id</text>
+<rect x="454" y="736" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="463" y="756" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">branch_id</text>
+<text x="463" y="776" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="656" y="736" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="665" y="756" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">employee_id</text>
+<text x="665" y="776" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="858" y="736" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="756" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="776" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="1060" y="736" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1262" y="736" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1464" y="736" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1666" y="736" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1868" y="736" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="44" y="791" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="811" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">loans</text>
+<text x="56" y="833" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK loan_id</text>
+<rect x="454" y="791" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="463" y="811" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">branch_id</text>
+<text x="463" y="831" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="656" y="791" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="665" y="811" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">employee_id</text>
+<text x="665" y="831" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="858" y="791" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="811" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="831" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..1</text>
+<rect x="1060" y="791" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1262" y="791" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1464" y="791" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1666" y="791" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="1675" y="811" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">application_id</text>
+<text x="1675" y="831" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..1</text>
+<rect x="1868" y="791" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="44" y="846" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="866" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">loan_repayments</text>
+<text x="56" y="888" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK installment_id</text>
+<rect x="454" y="846" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="656" y="846" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="665" y="866" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">collection_employee_id</text>
+<text x="665" y="886" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<text x="846" y="886" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" fill="#536579" text-anchor="end">NULL ✓</text>
+<rect x="858" y="846" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="866" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="886" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="1060" y="846" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1262" y="846" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1464" y="846" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1666" y="846" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1868" y="846" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="1877" y="866" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">loan_id</text>
+<text x="1877" y="886" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="44" y="901" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="921" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">loan_risk_history</text>
+<text x="56" y="943" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK snapshot_id</text>
+<rect x="454" y="901" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="656" y="901" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="858" y="901" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="921" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="941" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="1060" y="901" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1262" y="901" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1464" y="901" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1666" y="901" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1868" y="901" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="1877" y="921" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">loan_id</text>
+<text x="1877" y="941" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="44" y="956" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="976" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">life_insurance</text>
+<text x="56" y="998" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK policy_id</text>
+<rect x="454" y="956" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="463" y="976" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">branch_id</text>
+<text x="463" y="996" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="656" y="956" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="665" y="976" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">employee_id</text>
+<text x="665" y="996" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="858" y="956" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="976" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="996" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..1</text>
+<rect x="1060" y="956" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1262" y="956" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1464" y="956" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1666" y="956" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1868" y="956" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="44" y="1011" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="1031" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">general_insurance</text>
+<text x="56" y="1053" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK policy_id</text>
+<rect x="454" y="1011" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="463" y="1031" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">branch_id</text>
+<text x="463" y="1051" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="656" y="1011" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="665" y="1031" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">employee_id</text>
+<text x="665" y="1051" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..*</text>
+<rect x="858" y="1011" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="1031" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="1051" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..1</text>
+<rect x="1060" y="1011" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1262" y="1011" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1464" y="1011" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1666" y="1011" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="1868" y="1011" width="198" height="52" rx="5" fill="#F9FAFB"/>
+<rect x="44" y="1066" width="405" height="52" rx="6" fill="#FFFFFF"/>
+<text x="56" y="1086" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#10243D" text-anchor="start">mutual_funds</text>
+<text x="56" y="1108" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#536579" text-anchor="start">PK investment_id</text>
+<rect x="454" y="1066" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="656" y="1066" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="858" y="1066" width="198" height="52" rx="5" fill="#F7F1E7"/>
+<text x="867" y="1086" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#10243D" text-anchor="start">customer_id</text>
+<text x="867" y="1106" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">1 → 0..1</text>
+<rect x="1060" y="1066" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1262" y="1066" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1464" y="1066" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1666" y="1066" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="1868" y="1066" width="198" height="52" rx="5" fill="#E9EDF2"/>
+<rect x="44" y="1133" width="2032" height="39" rx="7" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+<text x="60" y="1158" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#10243D" text-anchor="start">Gold cell = validated foreign key → parent PK. Cardinality shown from parent to child in the saved baseline; nullable reference marked NULL ✓.</text>
+<polyline points="44,1184 2076,1184" fill="none" stroke="#DCE3EA" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="44" y="1211" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="start">Verified against 788,600 original cleaned rows. CSV links are logical references; no database FK enforcement is asserted.</text>
+<text x="2076" y="1211" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#536579" text-anchor="end">NAKUL PAWAR  /  SYNTHETIC DATA PORTFOLIO</text></svg>

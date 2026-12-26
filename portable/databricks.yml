@@ -1,0 +1,20 @@
+bundle:
+  name: banking360
+
+include:
+  - resources/*.yml
+
+# Sync code only; keep local data and report assets out of the workspace deployment.
+sync:
+  exclude:
+    - docs/**
+    - data/**
+    - powerbi/**
+    - checks/**
+    - "*.md"
+targets:
+  prod:
+    mode: production
+    workspace:
+      host: https://YOUR-WORKSPACE.azuredatabricks.net
+      root_path: /Workspace/Users/${workspace.current_user.userName}/.bundle/banking360/prod

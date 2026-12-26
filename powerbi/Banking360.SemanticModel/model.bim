@@ -1,0 +1,3721 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"dim_customer\", \"dim_branch\", \"dim_loan\", \"dim_date\", \"fact_risk\", \"fact_disbursement\", \"fact_application\", \"fact_installment\", \"fact_payment\", \"fact_card_activity\", \"fact_product\", \"data_quality_audit\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "cultures": [
+      {
+        "name": "en-US",
+        "linguisticMetadata": {
+          "content": {
+            "Entities": {
+              "data_quality_audit.accepted_rows": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Accepted Rows"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Accepted Rows": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.accounts": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Accounts"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Accounts": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.active_holders": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Active Holders"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Active Holders": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.active_life_policies": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Active Life Policies"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Active Life Policies": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.amount_collected_rate": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Amount Collected Rate"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Amount Collected Rate": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.any_arrears": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Any Arrears"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Any Arrears": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.application_mix": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Application Mix"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Application Mix": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.applications": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Applications"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Applications": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.approval_rate": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Approval Rate"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Approval Rate": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "Approved %": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.approval_rate_trend": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Approval Rate Trend"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Approval Rate Trend": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.bank_attempts": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Bank Attempts"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Bank Attempts": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.book_share": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Book Share"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Book share": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.branches": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Branches"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Branches": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.card_purchases_cr": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Card Purchases Cr"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Card Purchases Cr": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.cards": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Cards"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Cards": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.column91_loans": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "91+ Loans"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "91+ loans": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.column91_principal_cr": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "91+ Principal Cr"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "91+ principal": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "91+ Principal Cr": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.column91_share": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "91+ Share"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "91+ Share": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.column91_share_trend": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "91+ Share Trend"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "91+ Share Trend": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.customer_mix": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Customer Mix"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Customer Mix": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.customers": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Customers"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Customers": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.decision_hours": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Decision Hours"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Decision Hours": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "Mean time": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.disbursed_inr_cr_trend": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Disbursed INR Cr Trend"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Disbursed INR Cr Trend": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.excluded_rows": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Excluded Rows"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Excluded Rows": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.failure_mix": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Failure Mix"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Failure Mix": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.families_per_customer": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Families Per Customer"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Families Per Customer": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.fund_coverage": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Fund Coverage"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Mutual funds": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.fund_holdings": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Fund Holdings"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Fund Holdings": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.home_share": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Home Share"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Home Share": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.instalment_mix": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Instalment Mix"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Instalment Mix": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.instalments_due": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Instalments Due"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Instalments Due": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.late_loan_count": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Late Loan Count"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Late Loan Count": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.life_coverage": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Life Coverage"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Life cover": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.loan_mix": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Loan Mix"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Loan Mix": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.loans_issued": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Loans Issued"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Loans Issued": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "Issued": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.mean_open_balance_l": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Mean Open Balance L"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Mean Open Balance L": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.mean_upi_latency": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Mean UPI Latency"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Mean latency": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.modelled_provision_cr": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Modelled Provision Cr"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Modelled Provision Cr": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.modelled_provision_l": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Modelled Provision L"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Provision": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.multi_product_rate": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Multi Product Rate"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Multi Product Rate": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "Multi-product": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.on_time_rate": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "On Time Rate"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "On Time Rate": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.on_time_rate_trend": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "On Time Rate Trend"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "On Time Rate Trend": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.open_loans": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Open Loans"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Open loans": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "Open": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.over_72_hours": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Over 72 Hours"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Over 72 Hours": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.overdue_emis_cr": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Overdue EMIs Cr"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Overdue EMIs Cr": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.overdue_emis_l": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Overdue EMIs L"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Overdue EMIs L": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.pending_applications": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Pending Applications"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Pending Applications": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.principal_cr": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Principal Cr"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Principal Cr": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "Principal": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.principal_cr_trend": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Principal Cr Trend"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Principal Cr Trend": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.raw_rows": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Raw Rows"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Raw Rows": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.recent_emis": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Recent EMIs"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "EMIs": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.recent_overdue_emis_l": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Recent Overdue EMIs L"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Overdue": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.recent_paid_inr_cr": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Recent Paid INR Cr"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Paid": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.recent_scheduled_inr_cr": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Recent Scheduled INR Cr"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Scheduled": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.recovered_inr_cr": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Recovered INR Cr"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Recovered INR Cr": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.rejections": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Rejections"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Rejections": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.risk_mix": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Risk Mix"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Risk Mix": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.secured_share": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Secured Share"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Secured Share": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.snapshot_arrears_l": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Snapshot Arrears L"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Overdue EMIs": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.successful_bank_value_cr_trend": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Successful Bank Value Cr Trend"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Successful Bank Value Cr Trend": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.upi_attempts": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "UPI Attempts"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Attempts": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "UPI Attempts": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.upi_failures": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "UPI Failures"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "UPI Failures": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "Failures": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.upi_success": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "UPI Success"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Success": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "UPI Success": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_quality_audit.within_72_hours": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "data_quality_audit",
+                    "ConceptualProperty": "Within 72 Hours"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Within 72 Hours": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "Within 72 h": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "dim_branch.region": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "dim_branch",
+                    "ConceptualProperty": "region"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Region": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "dim_customer.customer_segment": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "dim_customer",
+                    "ConceptualProperty": "customer_segment"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Segment": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "dim_customer.employment_type": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "dim_customer",
+                    "ConceptualProperty": "employment_type"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "employment_type": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "dim_customer.family_count": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "dim_customer",
+                    "ConceptualProperty": "family_count"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "family_count": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "dim_date.year_month": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "dim_date",
+                    "ConceptualProperty": "year_month"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "year_month": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "Due month": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "dim_loan.loan_type": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "dim_loan",
+                    "ConceptualProperty": "loan_type"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "loan_type": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  },
+                  {
+                    "Type": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_application.application_channel": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_application",
+                    "ConceptualProperty": "application_channel"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Channel": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_application.application_status": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_application",
+                    "ConceptualProperty": "application_status"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "application_status": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_application.rejection_reason": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_application",
+                    "ConceptualProperty": "rejection_reason"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "rejection_reason": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_disbursement.loan_status": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_disbursement",
+                    "ConceptualProperty": "loan_status"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "loan_status": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_installment.timing": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_installment",
+                    "ConceptualProperty": "timing"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "timing": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_payment.failure_reason": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_payment",
+                    "ConceptualProperty": "failure_reason"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "failure_reason": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_payment.transaction_channel": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_payment",
+                    "ConceptualProperty": "transaction_channel"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "transaction_channel": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_payment.upi_app": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_payment",
+                    "ConceptualProperty": "upi_app"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "UPI app": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_product.product_family": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_product",
+                    "ConceptualProperty": "product_family"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "product_family": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_risk.arrears_band": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_risk",
+                    "ConceptualProperty": "arrears_band"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "arrears_band": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fact_risk.delinquency_bucket": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "fact_risk",
+                    "ConceptualProperty": "delinquency_bucket"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "delinquency_bucket": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              }
+            },
+            "Language": "en-US",
+            "Version": "2.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "f3bb0ca4-ba5e-4d0b-b334-3a4577a5bd34",
+        "fromColumn": "loan_id",
+        "fromTable": "fact_risk",
+        "toColumn": "loan_id",
+        "toTable": "dim_loan"
+      },
+      {
+        "name": "6a1a1d6f-30ab-4824-a93e-c88210561371",
+        "fromColumn": "customer_id",
+        "fromTable": "fact_risk",
+        "toColumn": "customer_id",
+        "toTable": "dim_customer"
+      },
+      {
+        "name": "4bd7bf77-b0f8-43ea-a5b3-0252209f8fa4",
+        "fromColumn": "branch_id",
+        "fromTable": "fact_risk",
+        "toColumn": "branch_id",
+        "toTable": "dim_branch"
+      },
+      {
+        "name": "476870c7-9666-4513-a345-aaa665829705",
+        "fromColumn": "snapshot_date",
+        "fromTable": "fact_risk",
+        "toColumn": "calendar_date",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "dba2a83a-3ba6-45a2-9795-f18586f7185d",
+        "fromColumn": "loan_id",
+        "fromTable": "fact_disbursement",
+        "toColumn": "loan_id",
+        "toTable": "dim_loan"
+      },
+      {
+        "name": "d92a94a9-92a7-47c0-907b-5b6dd15c3a2f",
+        "fromColumn": "customer_id",
+        "fromTable": "fact_disbursement",
+        "toColumn": "customer_id",
+        "toTable": "dim_customer"
+      },
+      {
+        "name": "9c8e78f8-6473-4016-93c3-236c26d90fef",
+        "fromColumn": "branch_id",
+        "fromTable": "fact_disbursement",
+        "toColumn": "branch_id",
+        "toTable": "dim_branch"
+      },
+      {
+        "name": "99c7308b-96cd-45dc-a27a-b9a6adb5e3f2",
+        "fromColumn": "disbursement_date",
+        "fromTable": "fact_disbursement",
+        "toColumn": "calendar_date",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "99233614-f82f-4089-8b00-12dde6ffe815",
+        "fromColumn": "customer_id",
+        "fromTable": "fact_application",
+        "toColumn": "customer_id",
+        "toTable": "dim_customer"
+      },
+      {
+        "name": "f84e221b-5fd6-487d-89d4-ff3d4c8025fc",
+        "fromColumn": "branch_id",
+        "fromTable": "fact_application",
+        "toColumn": "branch_id",
+        "toTable": "dim_branch"
+      },
+      {
+        "name": "7083fa74-cbfc-475f-9514-3cd91e728ad7",
+        "fromColumn": "application_day",
+        "fromTable": "fact_application",
+        "toColumn": "calendar_date",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "1b7af021-d0a9-4d17-ac9b-67d215d61456",
+        "fromColumn": "loan_id",
+        "fromTable": "fact_installment",
+        "toColumn": "loan_id",
+        "toTable": "dim_loan"
+      },
+      {
+        "name": "164ce669-0fca-4190-baed-7ddb92b56bfd",
+        "fromColumn": "customer_id",
+        "fromTable": "fact_installment",
+        "toColumn": "customer_id",
+        "toTable": "dim_customer"
+      },
+      {
+        "name": "8ffbf598-5068-4680-9d50-b7c88d0a187e",
+        "fromColumn": "branch_id",
+        "fromTable": "fact_installment",
+        "toColumn": "branch_id",
+        "toTable": "dim_branch"
+      },
+      {
+        "name": "11032415-1fb6-4c5a-bae9-f66941fb8a1b",
+        "fromColumn": "due_date",
+        "fromTable": "fact_installment",
+        "toColumn": "calendar_date",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "e8119770-2fff-4685-91b9-c0707b6f5ae3",
+        "fromColumn": "customer_id",
+        "fromTable": "fact_payment",
+        "toColumn": "customer_id",
+        "toTable": "dim_customer"
+      },
+      {
+        "name": "c3a5cde1-b428-4037-bc35-6f80f553bc8b",
+        "fromColumn": "branch_id",
+        "fromTable": "fact_payment",
+        "toColumn": "branch_id",
+        "toTable": "dim_branch"
+      },
+      {
+        "name": "eacc04c5-505c-48b2-95ec-50736c1070d3",
+        "fromColumn": "payment_day",
+        "fromTable": "fact_payment",
+        "toColumn": "calendar_date",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "4cb9c6c8-4155-403e-ab68-69f6a8fd7d4a",
+        "fromColumn": "customer_id",
+        "fromTable": "fact_card_activity",
+        "toColumn": "customer_id",
+        "toTable": "dim_customer"
+      },
+      {
+        "name": "56b13220-fd2f-4d56-bac1-18d304e3351d",
+        "fromColumn": "branch_id",
+        "fromTable": "fact_card_activity",
+        "toColumn": "branch_id",
+        "toTable": "dim_branch"
+      },
+      {
+        "name": "1ce57176-c462-43cb-aa6b-b7ea4cac1db1",
+        "fromColumn": "payment_day",
+        "fromTable": "fact_card_activity",
+        "toColumn": "calendar_date",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "453dfd1d-ce3f-4043-8498-682dad637a13",
+        "fromColumn": "customer_id",
+        "fromTable": "fact_product",
+        "toColumn": "customer_id",
+        "toTable": "dim_customer"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "dim_customer",
+        "columns": [
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "38c96db5-2175-4c7d-a367-fd6bbe1ce29b",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_name",
+            "dataType": "string",
+            "lineageTag": "d3f76e02-9e74-41b3-8dda-86795b41ddde",
+            "sourceColumn": "customer_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "state",
+            "dataType": "string",
+            "lineageTag": "a28d8b11-de1d-4294-a932-cd0ec55173da",
+            "sourceColumn": "state",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "city",
+            "dataType": "string",
+            "lineageTag": "662e4396-3cd4-4569-a54a-8cd33e954b1b",
+            "sourceColumn": "city",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_segment",
+            "dataType": "string",
+            "lineageTag": "5f93ec30-8d1b-4b4e-a72c-c5d6e4986a7c",
+            "sourceColumn": "customer_segment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "occupation",
+            "dataType": "string",
+            "lineageTag": "22880db3-f02b-484e-b9e9-bcf17a306833",
+            "sourceColumn": "occupation",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "employment_type",
+            "dataType": "string",
+            "lineageTag": "42c5f566-8621-4633-bdf2-356eae0ce603",
+            "sourceColumn": "employment_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_since",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "2e700929-1c60-489a-a08c-4b61e9ec96f0",
+            "sourceColumn": "customer_since",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "annual_income",
+            "dataType": "decimal",
+            "lineageTag": "161c9d98-dc37-4f7e-9cf7-8fb99c7c2cbb",
+            "sourceColumn": "annual_income",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "credit_score",
+            "dataType": "int64",
+            "lineageTag": "66a27b6a-7a92-469d-8d48-f83d513c7304",
+            "sourceColumn": "credit_score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "family_count",
+            "dataType": "int64",
+            "lineageTag": "3cb658be-a0c2-4b4e-9cd4-495b4838e18a",
+            "sourceColumn": "family_count",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "a17d733b-6d36-4c51-b7f2-967d237485d5",
+        "partitions": [
+          {
+            "name": "dim_customer",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT c.[customer_id] AS [customer_id], c.[customer_name] AS [customer_name], c.[state] AS [state], c.[city] AS [city], c.[customer_segment] AS [customer_segment], c.[occupation] AS [occupation], c.[employment_type] AS [employment_type], c.[customer_since] AS [customer_since], c.[annual_income] AS [annual_income], c.[credit_score] AS [credit_score], COALESCE(f.families,0) AS [family_count] FROM dbo.dim_customer c LEFT JOIN (SELECT customer_id,COUNT(DISTINCT product_family) AS families FROM (SELECT customer_id,account_id AS product_id,'Bank account' AS product_family,account_status AS product_status FROM dbo.dim_account UNION ALL SELECT customer_id,card_id AS product_id,'Credit card' AS product_family,card_status AS product_status FROM dbo.dim_credit_card UNION ALL SELECT customer_id,loan_id AS product_id,'Loan' AS product_family,loan_status AS product_status FROM dbo.fact_loans UNION ALL SELECT customer_id,policy_id AS product_id,'Life insurance' AS product_family,policy_status AS product_status FROM dbo.fact_life_insurance UNION ALL SELECT customer_id,policy_id AS product_id,'General insurance' AS product_family,policy_status AS product_status FROM dbo.fact_general_insurance UNION ALL SELECT customer_id,investment_id AS product_id,'Mutual fund' AS product_family,investment_status AS product_status FROM dbo.fact_mutual_funds) products WHERE product_status IN ('Active','Defaulted') GROUP BY customer_id) f ON f.customer_id=c.customer_id\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"customer_id\", type text}, {\"customer_name\", type text}, {\"state\", type text}, {\"city\", type text}, {\"customer_segment\", type text}, {\"occupation\", type text}, {\"employment_type\", type text}, {\"customer_since\", type date}, {\"annual_income\", Currency.Type}, {\"credit_score\", Int64.Type}, {\"family_count\", Int64.Type}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_branch",
+        "columns": [
+          {
+            "name": "branch_id",
+            "dataType": "string",
+            "lineageTag": "b29e102e-8dd2-42cd-9d06-cb4cc3bedf31",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region",
+            "dataType": "string",
+            "lineageTag": "bcf2e2d8-d0cc-48bb-a9a7-3d262a840769",
+            "sourceColumn": "region",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "branch_name",
+            "dataType": "string",
+            "lineageTag": "6715e5dc-b86b-4c91-a443-24cab510f875",
+            "sourceColumn": "branch_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "city",
+            "dataType": "string",
+            "lineageTag": "3e3c7f3d-4f43-4041-9b6e-8c6ac93647f2",
+            "sourceColumn": "city",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "state",
+            "dataType": "string",
+            "lineageTag": "5af67e55-3399-4a46-9ceb-627d0affda71",
+            "sourceColumn": "state",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "eec00557-ff6d-4a21-851d-e01e1c6fe1e6",
+        "partitions": [
+          {
+            "name": "dim_branch",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT [branch_id] AS [branch_id], [region] AS [region], [branch_name] AS [branch_name], [city] AS [city], [state] AS [state] FROM dbo.dim_branch\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"branch_id\", type text}, {\"region\", type text}, {\"branch_name\", type text}, {\"city\", type text}, {\"state\", type text}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_loan",
+        "columns": [
+          {
+            "name": "loan_id",
+            "dataType": "string",
+            "lineageTag": "d9609c62-3e53-4fd6-835a-cec2d7bbc84d",
+            "sourceColumn": "loan_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "loan_type",
+            "dataType": "string",
+            "lineageTag": "2616acb2-806a-47c6-af24-dc98b127a5e2",
+            "sourceColumn": "loan_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "secured_flag",
+            "dataType": "int64",
+            "lineageTag": "9dd92972-b7bc-40f4-b503-3d45f4dd9a3c",
+            "sourceColumn": "secured_flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "risk_grade_at_origination",
+            "dataType": "string",
+            "lineageTag": "5f8916c3-b30e-4ecb-9d3a-889d548951b0",
+            "sourceColumn": "risk_grade_at_origination",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "f346f397-49d7-49b2-bf31-112566823181",
+        "partitions": [
+          {
+            "name": "dim_loan",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT [loan_id] AS [loan_id], [loan_type] AS [loan_type], [secured_flag] AS [secured_flag], [risk_grade_at_origination] AS [risk_grade_at_origination] FROM dbo.fact_loans\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"loan_id\", type text}, {\"loan_type\", type text}, {\"secured_flag\", Int64.Type}, {\"risk_grade_at_origination\", type text}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_date",
+        "columns": [
+          {
+            "name": "calendar_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "e870a261-5b93-4a39-b84f-ca3db14bbd5b",
+            "sourceColumn": "calendar_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year_month",
+            "dataType": "string",
+            "lineageTag": "af6db992-4fa9-4881-9478-9ffd2f299a7c",
+            "sourceColumn": "year_month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year",
+            "dataType": "int64",
+            "lineageTag": "10dcaf19-2b8b-4fb9-be8f-991e8b25ae70",
+            "sourceColumn": "year",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "807d2f11-d695-4d8d-bbb0-a943ee5f362d",
+        "partitions": [
+          {
+            "name": "dim_date",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT [date] AS [calendar_date], [year_month] AS [year_month], [year] AS [year] FROM dbo.dim_date WHERE [date]<=CAST(GETDATE() AS date)\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"calendar_date\", type date}, {\"year_month\", type text}, {\"year\", Int64.Type}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_risk",
+        "columns": [
+          {
+            "name": "loan_id",
+            "dataType": "string",
+            "lineageTag": "c0cf2257-aa2b-4b42-9f9e-d1ea54b7bd5b",
+            "sourceColumn": "loan_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "fb635d6b-0e6c-476c-b038-12ad99d2db6a",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "branch_id",
+            "dataType": "string",
+            "lineageTag": "32a0de8d-de9d-4220-9b0a-c552d72d3182",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "snapshot_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "e902e3f0-bb63-49b0-9ef0-3289191771fc",
+            "sourceColumn": "snapshot_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "closing_principal",
+            "dataType": "double",
+            "lineageTag": "7555bcbb-9617-4696-8276-d72a2f634319",
+            "sourceColumn": "closing_principal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "overdue_principal",
+            "dataType": "double",
+            "lineageTag": "f9716b1f-9336-4986-a3ea-cc23ab470052",
+            "sourceColumn": "overdue_principal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "overdue_interest",
+            "dataType": "double",
+            "lineageTag": "8ac777c1-04fa-490e-80ac-99539a4b5961",
+            "sourceColumn": "overdue_interest",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "days_past_due",
+            "dataType": "int64",
+            "lineageTag": "d8a4a9f7-0241-4751-bfa1-0886347e52ff",
+            "sourceColumn": "days_past_due",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "default_flag",
+            "dataType": "int64",
+            "lineageTag": "344738e2-4615-4399-8319-833e156609be",
+            "sourceColumn": "default_flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "provision_amount",
+            "dataType": "double",
+            "lineageTag": "da506474-2721-4219-b96b-98d53255b6fe",
+            "sourceColumn": "provision_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "delinquency_bucket",
+            "dataType": "string",
+            "lineageTag": "d8ebf428-58e5-49a7-a576-3749e7b19f42",
+            "sourceColumn": "delinquency_bucket",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "arrears_band",
+            "dataType": "string",
+            "lineageTag": "ec870f8a-3631-4a41-b746-8059a730cff2",
+            "sourceColumn": "arrears_band",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "b8c75084-8fd1-412f-86dc-1e7c1876c521",
+        "partitions": [
+          {
+            "name": "fact_risk",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT [loan_id] AS [loan_id], [customer_id] AS [customer_id], [branch_id] AS [branch_id], [snapshot_date] AS [snapshot_date], [closing_principal] AS [closing_principal], [overdue_principal] AS [overdue_principal], [overdue_interest] AS [overdue_interest], [days_past_due] AS [days_past_due], [default_flag] AS [default_flag], [provision_amount] AS [provision_amount], [delinquency_bucket] AS [delinquency_bucket], CASE WHEN days_past_due=0 THEN 'Current' WHEN days_past_due<=90 THEN N'1–90 days late' ELSE '91+ days late' END AS [arrears_band] FROM dbo.fact_loan_risk_history\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"loan_id\", type text}, {\"customer_id\", type text}, {\"branch_id\", type text}, {\"snapshot_date\", type date}, {\"closing_principal\", type number}, {\"overdue_principal\", type number}, {\"overdue_interest\", type number}, {\"days_past_due\", Int64.Type}, {\"default_flag\", Int64.Type}, {\"provision_amount\", type number}, {\"delinquency_bucket\", type text}, {\"arrears_band\", type text}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_disbursement",
+        "columns": [
+          {
+            "name": "loan_id",
+            "dataType": "string",
+            "lineageTag": "86ac07a3-0073-43ce-b57f-6c33183a8e10",
+            "sourceColumn": "loan_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "4ea7865c-0ea6-4b9c-b747-a7be4acb6ace",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "branch_id",
+            "dataType": "string",
+            "lineageTag": "a9c6013d-3776-4c47-b72e-d2654bbccec0",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "loan_type",
+            "dataType": "string",
+            "lineageTag": "f372ab75-e360-467d-b5ca-1e6821495550",
+            "sourceColumn": "loan_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "disbursement_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "98ac28a7-59b4-480f-a16d-3a495d9a3820",
+            "sourceColumn": "disbursement_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "disbursed_amount",
+            "dataType": "decimal",
+            "lineageTag": "52134425-0abb-42aa-8aee-0a6fdba221a7",
+            "sourceColumn": "disbursed_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "loan_status",
+            "dataType": "string",
+            "lineageTag": "32acdb9d-4dae-4553-8a98-f4be6a6f80d9",
+            "sourceColumn": "loan_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "secured_flag",
+            "dataType": "int64",
+            "lineageTag": "9a38a278-0ae0-42a5-9050-1add3f919d8d",
+            "sourceColumn": "secured_flag",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "05146520-aaf6-4ae4-86db-13c1169582c0",
+        "partitions": [
+          {
+            "name": "fact_disbursement",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT [loan_id] AS [loan_id], [customer_id] AS [customer_id], [branch_id] AS [branch_id], [loan_type] AS [loan_type], [disbursement_date] AS [disbursement_date], [disbursed_amount] AS [disbursed_amount], [loan_status] AS [loan_status], [secured_flag] AS [secured_flag] FROM dbo.fact_loans\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"loan_id\", type text}, {\"customer_id\", type text}, {\"branch_id\", type text}, {\"loan_type\", type text}, {\"disbursement_date\", type date}, {\"disbursed_amount\", Currency.Type}, {\"loan_status\", type text}, {\"secured_flag\", Int64.Type}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_application",
+        "columns": [
+          {
+            "name": "application_id",
+            "dataType": "string",
+            "lineageTag": "241a8e54-aff5-483d-aaf5-cf3bc6bc0ed2",
+            "sourceColumn": "application_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "5167f37c-b337-4477-a35d-999075679c25",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "branch_id",
+            "dataType": "string",
+            "lineageTag": "5dc5a223-7548-4324-b83d-cf48161ff97b",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "application_day",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "ce43359a-c22b-4669-9854-675406f365f1",
+            "sourceColumn": "application_day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "decision_hours",
+            "dataType": "double",
+            "lineageTag": "8ea6d374-940a-4591-ad81-db386cc57bb2",
+            "sourceColumn": "decision_hours",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "application_channel",
+            "dataType": "string",
+            "lineageTag": "2c3ef4dd-f8e7-449a-adc2-99fa02b40fe3",
+            "sourceColumn": "application_channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "application_status",
+            "dataType": "string",
+            "lineageTag": "5504d601-328b-4e04-8cf6-9ec2bff52c45",
+            "sourceColumn": "application_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rejection_reason",
+            "dataType": "string",
+            "lineageTag": "06e34d73-94d6-4986-9e22-fdde4a41df0a",
+            "sourceColumn": "rejection_reason",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "requested_amount",
+            "dataType": "decimal",
+            "lineageTag": "d035116e-2500-4f2a-98e0-c5e0dc86ae39",
+            "sourceColumn": "requested_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "loan_type",
+            "dataType": "string",
+            "lineageTag": "7f2567a9-d7e3-4352-bd6a-778034c1fb1e",
+            "sourceColumn": "loan_type",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "143e693c-3db7-4069-bd7e-1699a55439c8",
+        "partitions": [
+          {
+            "name": "fact_application",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT [application_id] AS [application_id], [customer_id] AS [customer_id], [branch_id] AS [branch_id], CAST(application_datetime AS date) AS [application_day], DATEDIFF_BIG(second,application_datetime,decision_datetime)/3600.0 AS [decision_hours], [application_channel] AS [application_channel], [application_status] AS [application_status], [rejection_reason] AS [rejection_reason], [requested_amount] AS [requested_amount], [loan_type] AS [loan_type] FROM dbo.fact_loan_applications\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"application_id\", type text}, {\"customer_id\", type text}, {\"branch_id\", type text}, {\"application_day\", type date}, {\"decision_hours\", type number}, {\"application_channel\", type text}, {\"application_status\", type text}, {\"rejection_reason\", type text}, {\"requested_amount\", Currency.Type}, {\"loan_type\", type text}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_installment",
+        "columns": [
+          {
+            "name": "installment_id",
+            "dataType": "string",
+            "lineageTag": "bd70b578-eef2-48fa-9d03-393c24a01f8a",
+            "sourceColumn": "installment_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "loan_id",
+            "dataType": "string",
+            "lineageTag": "20017e8a-680d-4e43-84b6-0f2dc2ce07d4",
+            "sourceColumn": "loan_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "738e3a46-d33c-4138-8d56-e3a4e5c8a3c1",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "branch_id",
+            "dataType": "string",
+            "lineageTag": "39c3edb3-f9c7-49e6-b33e-5f2b70209fed",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "due_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "2bb5a9e7-3c63-49c1-bf96-86fdba4a2104",
+            "sourceColumn": "due_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "days_past_due",
+            "dataType": "int64",
+            "lineageTag": "45c3870b-9a63-4589-9740-cd77708b1996",
+            "sourceColumn": "days_past_due",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "repayment_status",
+            "dataType": "string",
+            "lineageTag": "09cf2040-63cf-49c2-adad-bd45e27554c1",
+            "sourceColumn": "repayment_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "emi_due_amount",
+            "dataType": "double",
+            "lineageTag": "611f9ecf-9c62-4474-900f-2f8d6716fd59",
+            "sourceColumn": "emi_due_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_amount_paid",
+            "dataType": "double",
+            "lineageTag": "e4160cee-d794-460c-943e-5c8ccbc449d0",
+            "sourceColumn": "total_amount_paid",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "overdue_amount",
+            "dataType": "double",
+            "lineageTag": "f05c06b5-2f47-4a91-aa47-03a8a2ee79eb",
+            "sourceColumn": "overdue_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "recovery_amount",
+            "dataType": "double",
+            "lineageTag": "20f7b034-d8eb-4acd-9b72-931e6e35971a",
+            "sourceColumn": "recovery_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "timing",
+            "dataType": "string",
+            "lineageTag": "5f7fb29e-f96f-4621-9150-5ec3d12e1394",
+            "sourceColumn": "timing",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "4b703684-5c64-4526-b0d2-36cb19316526",
+        "partitions": [
+          {
+            "name": "fact_installment",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT [installment_id] AS [installment_id], [loan_id] AS [loan_id], [customer_id] AS [customer_id], [branch_id] AS [branch_id], [due_date] AS [due_date], [days_past_due] AS [days_past_due], [repayment_status] AS [repayment_status], [emi_due_amount] AS [emi_due_amount], [total_amount_paid] AS [total_amount_paid], [overdue_amount] AS [overdue_amount], [recovery_amount] AS [recovery_amount], CASE WHEN repayment_status='Overdue' THEN 'Unpaid' WHEN days_past_due=0 THEN 'On time' ELSE 'Paid late' END AS [timing] FROM dbo.fact_loan_repayments\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"installment_id\", type text}, {\"loan_id\", type text}, {\"customer_id\", type text}, {\"branch_id\", type text}, {\"due_date\", type date}, {\"days_past_due\", Int64.Type}, {\"repayment_status\", type text}, {\"emi_due_amount\", type number}, {\"total_amount_paid\", type number}, {\"overdue_amount\", type number}, {\"recovery_amount\", type number}, {\"timing\", type text}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_payment",
+        "columns": [
+          {
+            "name": "transaction_id",
+            "dataType": "string",
+            "lineageTag": "a91ebcfb-2113-439b-a84c-9a5dbad33a9d",
+            "sourceColumn": "transaction_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "a124ff52-6f7b-4a48-b42e-94f954218251",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "account_id",
+            "dataType": "string",
+            "lineageTag": "3d4aee48-0b07-4adf-bb7b-10c25b4cdf7e",
+            "sourceColumn": "account_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "branch_id",
+            "dataType": "string",
+            "lineageTag": "8a2d8ef3-59b0-450f-899e-3d91c31137d2",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "payment_day",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "2cc01c5f-a089-4798-a4ec-86ccbea0b589",
+            "sourceColumn": "payment_day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "transaction_channel",
+            "dataType": "string",
+            "lineageTag": "157ca6c1-1d8c-4de6-b3f7-ced740586d68",
+            "sourceColumn": "transaction_channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "transaction_status",
+            "dataType": "string",
+            "lineageTag": "7e3a9bf8-9a7b-453f-9208-d5470b7a832e",
+            "sourceColumn": "transaction_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "failure_reason",
+            "dataType": "string",
+            "lineageTag": "8bd101b0-e246-42c0-9a8f-b373d22aab04",
+            "sourceColumn": "failure_reason",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "transaction_amount",
+            "dataType": "decimal",
+            "lineageTag": "2ad6553a-614d-47d5-804f-fa70ec638169",
+            "sourceColumn": "transaction_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "upi_app",
+            "dataType": "string",
+            "lineageTag": "863a987e-77e9-445e-bdc2-a429ab1bbbc2",
+            "sourceColumn": "upi_app",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "response_time_ms",
+            "dataType": "double",
+            "lineageTag": "3196a669-6f97-4a29-9e18-4fc62a3832cf",
+            "sourceColumn": "response_time_ms",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "cf8791d5-b013-4464-9255-603eed83de0d",
+        "partitions": [
+          {
+            "name": "fact_payment",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT t.[transaction_id] AS [transaction_id], t.[customer_id] AS [customer_id], t.[account_id] AS [account_id], t.[branch_id] AS [branch_id], CAST(transaction_datetime AS date) AS [payment_day], t.[transaction_channel] AS [transaction_channel], t.[transaction_status] AS [transaction_status], t.[failure_reason] AS [failure_reason], t.[transaction_amount] AS [transaction_amount], u.[upi_app] AS [upi_app], u.[response_time_ms] AS [response_time_ms] FROM dbo.fact_transactions t LEFT JOIN (SELECT transaction_id,MAX(upi_app) AS upi_app,MAX(response_time_ms) AS response_time_ms FROM dbo.fact_upi_transactions GROUP BY transaction_id HAVING COUNT(*)=1) u ON t.transaction_id=u.transaction_id\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"transaction_id\", type text}, {\"customer_id\", type text}, {\"account_id\", type text}, {\"branch_id\", type text}, {\"payment_day\", type date}, {\"transaction_channel\", type text}, {\"transaction_status\", type text}, {\"failure_reason\", type text}, {\"transaction_amount\", Currency.Type}, {\"upi_app\", type text}, {\"response_time_ms\", type number}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_card_activity",
+        "columns": [
+          {
+            "name": "card_id",
+            "dataType": "string",
+            "lineageTag": "725c2c3e-1d18-49e8-87d1-39cc55639d9d",
+            "sourceColumn": "card_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "b046833b-c0c2-4375-8b8e-c2a1519cafd4",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "branch_id",
+            "dataType": "string",
+            "lineageTag": "d655945d-21b8-4773-92b3-5b63d060ce2e",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "payment_day",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "55aeae97-8675-4a67-8b3a-7f0744cf08b5",
+            "sourceColumn": "payment_day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "transaction_type",
+            "dataType": "string",
+            "lineageTag": "4eb4d656-2f3f-4c53-ba36-1b4087971fba",
+            "sourceColumn": "transaction_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "transaction_amount",
+            "dataType": "decimal",
+            "lineageTag": "b9fdcfff-9537-405a-a6fa-2f5c8e1033f5",
+            "sourceColumn": "transaction_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "transaction_status",
+            "dataType": "string",
+            "lineageTag": "d00e22b6-0a58-4590-8459-7616e4f4e2a5",
+            "sourceColumn": "transaction_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "merchant_category",
+            "dataType": "string",
+            "lineageTag": "508a9955-198a-4636-a2a8-ef148898996c",
+            "sourceColumn": "merchant_category",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "1e2c7b45-080d-4c48-b9e3-49e7c25f1f2c",
+        "partitions": [
+          {
+            "name": "fact_card_activity",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT [card_id] AS [card_id], [customer_id] AS [customer_id], [branch_id] AS [branch_id], CAST(transaction_datetime AS date) AS [payment_day], [transaction_type] AS [transaction_type], [transaction_amount] AS [transaction_amount], [transaction_status] AS [transaction_status], [merchant_category] AS [merchant_category] FROM dbo.fact_credit_card_transactions\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"card_id\", type text}, {\"customer_id\", type text}, {\"branch_id\", type text}, {\"payment_day\", type date}, {\"transaction_type\", type text}, {\"transaction_amount\", Currency.Type}, {\"transaction_status\", type text}, {\"merchant_category\", type text}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_product",
+        "columns": [
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "66a24972-95b3-4453-b2b7-4554cd703da6",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_id",
+            "dataType": "string",
+            "lineageTag": "19d2066e-46de-40c2-96d7-d46d1953e94f",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_family",
+            "dataType": "string",
+            "lineageTag": "d6bbb5ea-8972-40ef-b117-eeb37051363f",
+            "sourceColumn": "product_family",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_status",
+            "dataType": "string",
+            "lineageTag": "46d39e5f-596d-48ef-82dc-a37fd5a8d7d2",
+            "sourceColumn": "product_status",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "c84a9b55-5870-4198-9852-8ed117daa374",
+        "partitions": [
+          {
+            "name": "fact_product",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  NoEmpty = Sql.Database(\"your-sql-server.database.windows.net\", \"banking360_db\", [Query=\"SELECT [customer_id] AS [customer_id], [product_id] AS [product_id], [product_family] AS [product_family], [product_status] AS [product_status] FROM (SELECT customer_id,account_id AS product_id,'Bank account' AS product_family,account_status AS product_status FROM dbo.dim_account UNION ALL SELECT customer_id,card_id AS product_id,'Credit card' AS product_family,card_status AS product_status FROM dbo.dim_credit_card UNION ALL SELECT customer_id,loan_id AS product_id,'Loan' AS product_family,loan_status AS product_status FROM dbo.fact_loans UNION ALL SELECT customer_id,policy_id AS product_id,'Life insurance' AS product_family,policy_status AS product_status FROM dbo.fact_life_insurance UNION ALL SELECT customer_id,policy_id AS product_id,'General insurance' AS product_family,policy_status AS product_status FROM dbo.fact_general_insurance UNION ALL SELECT customer_id,investment_id AS product_id,'Mutual fund' AS product_family,investment_status AS product_status FROM dbo.fact_mutual_funds) products\"]),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"customer_id\", type text}, {\"product_id\", type text}, {\"product_family\", type text}, {\"product_status\", type text}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "data_quality_audit",
+        "columns": [
+          {
+            "name": "source_file_name",
+            "dataType": "string",
+            "lineageTag": "30117d89-c1af-4dbf-987c-366751699aa0",
+            "sourceColumn": "source_file_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_row_count",
+            "dataType": "int64",
+            "lineageTag": "aae71476-1416-4d86-86a2-d41b564cca32",
+            "sourceColumn": "source_row_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "duplicate_count",
+            "dataType": "int64",
+            "lineageTag": "2c64fbea-2060-4909-aa64-b545b17049e5",
+            "sourceColumn": "duplicate_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quarantined_row_count",
+            "dataType": "int64",
+            "lineageTag": "6c78925d-c281-41fd-ad33-36bf68e04f7a",
+            "sourceColumn": "quarantined_row_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "corrected_row_count",
+            "dataType": "int64",
+            "lineageTag": "4a489c8a-f9d7-450c-93bf-4e35aaed940a",
+            "sourceColumn": "corrected_row_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "accepted_row_count",
+            "dataType": "int64",
+            "lineageTag": "2e66364d-59cf-4352-88aa-4ebab169a5ea",
+            "sourceColumn": "accepted_row_count",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "483a1bef-735c-42e4-a41c-a5f55b6180fa",
+        "measures": [
+          {
+            "name": "Snapshot Date",
+            "displayFolder": "Report",
+            "expression": "CALCULATE(MAX(fact_risk[snapshot_date]), REMOVEFILTERS(fact_risk[arrears_band],fact_risk[delinquency_bucket],fact_risk[days_past_due]))",
+            "formatString": "dd mmm yyyy",
+            "lineageTag": "b310650d-6531-4f81-a6a0-dcad08715c94"
+          },
+          {
+            "name": "Principal",
+            "displayFolder": "Core",
+            "expression": "VAR Cut = [Snapshot Date] RETURN CALCULATE(SUM(fact_risk[closing_principal]), fact_risk[snapshot_date] = Cut)",
+            "formatString": "#,##0",
+            "lineageTag": "e8a51865-93f8-48bb-8431-9142dea9f824"
+          },
+          {
+            "name": "Open Loans",
+            "displayFolder": "Core",
+            "expression": "VAR Cut = [Snapshot Date] RETURN CALCULATE(COUNTROWS(fact_risk),fact_risk[snapshot_date]=Cut,fact_risk[closing_principal]>0)",
+            "formatString": "#,##0",
+            "lineageTag": "2489a64b-6dab-42ec-8087-83471774023d"
+          },
+          {
+            "name": "91+ Principal",
+            "displayFolder": "Core",
+            "expression": "COALESCE(CALCULATE([Principal], KEEPFILTERS(fact_risk[days_past_due] > 90)),0)",
+            "formatString": "#,##0",
+            "lineageTag": "4ed37260-c5ab-4f59-82e5-8e9b1a7ec3cd"
+          },
+          {
+            "name": "91+ Share",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([91+ Principal],[Principal])",
+            "formatString": "0.0%",
+            "lineageTag": "ca8625c1-977e-4efa-a4d5-b1be3575ad5f"
+          },
+          {
+            "name": "91+ Loans",
+            "displayFolder": "Core",
+            "expression": "CALCULATE([Open Loans],fact_risk[days_past_due]>90)",
+            "formatString": "#,##0",
+            "lineageTag": "ffff817e-3b27-4d3c-970e-10c94d624cd8"
+          },
+          {
+            "name": "Any Arrears",
+            "displayFolder": "Core",
+            "expression": "CALCULATE([Open Loans],fact_risk[days_past_due]>0)",
+            "formatString": "#,##0",
+            "lineageTag": "0ac72c90-0a6b-4c43-b552-489edd464e01"
+          },
+          {
+            "name": "Flagged Defaults",
+            "displayFolder": "Core",
+            "expression": "CALCULATE([Open Loans],fact_risk[default_flag]=1)",
+            "formatString": "#,##0",
+            "lineageTag": "cc85e98b-abbe-49f9-9336-0eb60c2e8a98"
+          },
+          {
+            "name": "Modelled Provision",
+            "displayFolder": "Core",
+            "expression": "VAR Cut = [Snapshot Date] RETURN CALCULATE(SUM(fact_risk[provision_amount]),fact_risk[snapshot_date]=Cut)",
+            "formatString": "#,##0",
+            "lineageTag": "f3de3373-fe29-4ead-ae27-f7f27efd6c3b"
+          },
+          {
+            "name": "Snapshot Arrears",
+            "displayFolder": "Core",
+            "expression": "VAR Cut = [Snapshot Date] RETURN CALCULATE(SUM(fact_risk[overdue_principal])+SUM(fact_risk[overdue_interest]),fact_risk[snapshot_date]=Cut)",
+            "formatString": "#,##0",
+            "lineageTag": "aeba011f-5232-454e-9ab6-49ba5ef9a570"
+          },
+          {
+            "name": "Customers",
+            "displayFolder": "Core",
+            "expression": "DISTINCTCOUNT(dim_customer[customer_id])",
+            "formatString": "#,##0",
+            "lineageTag": "f06104cf-1e10-4c67-85ad-2d668f834a73"
+          },
+          {
+            "name": "Active Families",
+            "displayFolder": "Core",
+            "expression": "COALESCE(CALCULATE(DISTINCTCOUNT(fact_product[product_family]),fact_product[product_status] IN {\"Active\",\"Defaulted\"}),0)",
+            "formatString": "#,##0",
+            "lineageTag": "a426240b-2760-4c2e-9aff-3c75416a6ac4"
+          },
+          {
+            "name": "Multi Product Customers",
+            "displayFolder": "Core",
+            "expression": "COUNTROWS(FILTER(VALUES(dim_customer[customer_id]),[Active Families]>=2))",
+            "formatString": "#,##0",
+            "lineageTag": "41847385-f84d-46c1-8c06-8e14182d3a5a"
+          },
+          {
+            "name": "Multi Product Rate",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Multi Product Customers],[Customers])",
+            "formatString": "0.0%",
+            "lineageTag": "95e1a68f-e17f-4ad4-b915-ff6b6dbb7a51"
+          },
+          {
+            "name": "Families Per Customer",
+            "displayFolder": "Report",
+            "expression": "AVERAGEX(VALUES(dim_customer[customer_id]),[Active Families])",
+            "formatString": "0.00",
+            "lineageTag": "32daef0f-adce-4d82-a418-ce1f956f182b"
+          },
+          {
+            "name": "Active Holders",
+            "displayFolder": "Core",
+            "expression": "CALCULATE(DISTINCTCOUNT(fact_product[customer_id]),fact_product[product_status] IN {\"Active\",\"Defaulted\"})",
+            "formatString": "#,##0",
+            "lineageTag": "2e4abc06-c196-4169-8c08-c8ea6705273a"
+          },
+          {
+            "name": "Active Life Policies",
+            "displayFolder": "Core",
+            "expression": "CALCULATE(COUNTROWS(fact_product),fact_product[product_family]=\"Life insurance\",fact_product[product_status]=\"Active\")",
+            "formatString": "#,##0",
+            "lineageTag": "3186fbab-ba4e-4c60-8f8f-e785929c0b83"
+          },
+          {
+            "name": "Fund Holdings",
+            "displayFolder": "Core",
+            "expression": "CALCULATE(COUNTROWS(fact_product),fact_product[product_family]=\"Mutual fund\",fact_product[product_status]=\"Active\")",
+            "formatString": "#,##0",
+            "lineageTag": "28306c66-591d-43fd-aed1-9f11fd6c1d0e"
+          },
+          {
+            "name": "Life Coverage",
+            "displayFolder": "Report",
+            "expression": "DIVIDE(CALCULATE([Active Holders],fact_product[product_family]=\"Life insurance\"),[Customers])",
+            "formatString": "0.0%",
+            "lineageTag": "1b66a53a-8b01-434c-a7d7-0507f499867e"
+          },
+          {
+            "name": "Fund Coverage",
+            "displayFolder": "Report",
+            "expression": "DIVIDE(CALCULATE([Active Holders],fact_product[product_family]=\"Mutual fund\"),[Customers])",
+            "formatString": "0.0%",
+            "lineageTag": "ffa69cbf-65ca-4dd5-bc8a-9644ee6eed46"
+          },
+          {
+            "name": "Loans Issued",
+            "displayFolder": "Core",
+            "expression": "COUNTROWS(fact_disbursement)",
+            "formatString": "#,##0",
+            "lineageTag": "1357e10d-4169-426e-914b-7d72fb851bbf"
+          },
+          {
+            "name": "Issued By Type",
+            "displayFolder": "Core",
+            "expression": "[Loans Issued]",
+            "formatString": "#,##0",
+            "lineageTag": "98ce57b2-a094-46ae-8228-60e490c8acff"
+          },
+          {
+            "name": "Disbursed INR",
+            "displayFolder": "Core",
+            "expression": "SUM(fact_disbursement[disbursed_amount])",
+            "formatString": "#,##0",
+            "lineageTag": "a769c1ca-d0fa-4f34-8f6b-98cf79dba72a"
+          },
+          {
+            "name": "Mean Open Balance",
+            "displayFolder": "Core",
+            "expression": "DIVIDE([Principal],[Open Loans])",
+            "formatString": "#,##0",
+            "lineageTag": "6c82b0f2-a6f1-4e13-a230-95f950f84b24"
+          },
+          {
+            "name": "Secured Share",
+            "displayFolder": "Report",
+            "expression": "DIVIDE(CALCULATE([Loans Issued],fact_disbursement[secured_flag]=1),[Loans Issued])",
+            "formatString": "0.0%",
+            "lineageTag": "f8158ca7-0e26-4513-8d92-c3ad67c70b07"
+          },
+          {
+            "name": "Book Share",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Principal],CALCULATE([Principal],REMOVEFILTERS(dim_loan[loan_type])))",
+            "formatString": "0.0%",
+            "lineageTag": "36f24ccb-5f86-4377-9098-128b1b4d8831"
+          },
+          {
+            "name": "Instalments Due",
+            "displayFolder": "Core",
+            "expression": "COUNTROWS(fact_installment)",
+            "formatString": "#,##0",
+            "lineageTag": "0c4bc6f7-289e-4d60-8957-ac154c37a003"
+          },
+          {
+            "name": "Scheduled INR",
+            "displayFolder": "Core",
+            "expression": "SUM(fact_installment[emi_due_amount])",
+            "formatString": "#,##0",
+            "lineageTag": "b26ce6dd-2ad3-470c-af15-78f97c087405"
+          },
+          {
+            "name": "Paid INR",
+            "displayFolder": "Core",
+            "expression": "SUM(fact_installment[total_amount_paid])",
+            "formatString": "#,##0",
+            "lineageTag": "22c0db9c-b0c2-4f87-a364-0421dabf0066"
+          },
+          {
+            "name": "Overdue EMIs",
+            "displayFolder": "Core",
+            "expression": "SUM(fact_installment[overdue_amount])",
+            "formatString": "#,##0",
+            "lineageTag": "758b4dec-8198-4d75-883f-d55ba4f31262"
+          },
+          {
+            "name": "On Time Rate",
+            "displayFolder": "Report",
+            "expression": "DIVIDE(CALCULATE([Instalments Due],fact_installment[days_past_due]=0,fact_installment[repayment_status]=\"Paid\"),[Instalments Due])",
+            "formatString": "0.0%",
+            "lineageTag": "8014f494-9694-47a6-b3a6-728ecba387bb"
+          },
+          {
+            "name": "Amount Collected Rate",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Paid INR],[Scheduled INR])",
+            "formatString": "0.0%",
+            "lineageTag": "98dfb3e5-9ae0-4bdb-a683-d97258d34ec3"
+          },
+          {
+            "name": "Recovered INR",
+            "displayFolder": "Core",
+            "expression": "SUM(fact_installment[recovery_amount])",
+            "formatString": "#,##0",
+            "lineageTag": "d8ce6933-d113-42ea-975a-d48232103464"
+          },
+          {
+            "name": "Applications",
+            "displayFolder": "Core",
+            "expression": "COUNTROWS(fact_application)",
+            "formatString": "#,##0",
+            "lineageTag": "e36081d5-eaf1-4917-a4f4-6b37ca318675"
+          },
+          {
+            "name": "Pending Applications",
+            "displayFolder": "Core",
+            "expression": "CALCULATE([Applications],fact_application[application_status]=\"Pending\")",
+            "formatString": "#,##0",
+            "lineageTag": "60142276-fffc-4530-a38a-98377893d564"
+          },
+          {
+            "name": "Decided",
+            "displayFolder": "Core",
+            "expression": "CALCULATE([Applications], KEEPFILTERS(fact_application[application_status] IN {\"Approved\",\"Rejected\"}))",
+            "formatString": "#,##0",
+            "lineageTag": "436a605c-5da2-40e5-aa39-665b86e9b8a5"
+          },
+          {
+            "name": "Approval Rate",
+            "displayFolder": "Report",
+            "expression": "DIVIDE(COALESCE(CALCULATE([Applications],fact_application[application_status]=\"Approved\"),0),[Decided])",
+            "formatString": "0.0%",
+            "lineageTag": "80e6b561-7013-4b78-a0c3-d09e441cb676"
+          },
+          {
+            "name": "Decision Hours",
+            "displayFolder": "Report",
+            "expression": "AVERAGE(fact_application[decision_hours])",
+            "formatString": "0.0\" h\"",
+            "lineageTag": "8cbfcb80-2365-4dd2-aa3e-3afb8b27cf93"
+          },
+          {
+            "name": "Within 72 Hours",
+            "displayFolder": "Report",
+            "expression": "DIVIDE(CALCULATE([Decided], NOT ISBLANK(fact_application[decision_hours]) && fact_application[decision_hours]<=72),[Decided])",
+            "formatString": "0.0%",
+            "lineageTag": "45bf0083-e249-4aab-b06d-6b0a0f107094"
+          },
+          {
+            "name": "Over 72 Hours",
+            "displayFolder": "Core",
+            "expression": "CALCULATE([Decided],fact_application[decision_hours]>72)",
+            "formatString": "#,##0",
+            "lineageTag": "335b5926-1bde-40a6-80ac-7ca9c730661f"
+          },
+          {
+            "name": "Bank Attempts",
+            "displayFolder": "Core",
+            "expression": "COUNTROWS(fact_payment)",
+            "formatString": "#,##0",
+            "lineageTag": "4cd457ac-640d-41a3-ae6c-2be7312ee2e6"
+          },
+          {
+            "name": "Successful Bank Value",
+            "displayFolder": "Core",
+            "expression": "CALCULATE(SUM(fact_payment[transaction_amount]),fact_payment[transaction_status]=\"Success\")",
+            "formatString": "#,##0",
+            "lineageTag": "a0c5e294-cf16-4e2e-a021-a79401719517"
+          },
+          {
+            "name": "UPI Attempts",
+            "displayFolder": "Core",
+            "expression": "CALCULATE([Bank Attempts], KEEPFILTERS(fact_payment[transaction_channel]=\"UPI\"))",
+            "formatString": "#,##0",
+            "lineageTag": "12717fcf-9814-40d6-95fc-0abbcdade130"
+          },
+          {
+            "name": "UPI Failures",
+            "displayFolder": "Core",
+            "expression": "CALCULATE([UPI Attempts],fact_payment[transaction_status]=\"Failed\")",
+            "formatString": "#,##0",
+            "lineageTag": "68887fe3-d38f-41ee-89b1-8583269ab1bc"
+          },
+          {
+            "name": "UPI Success",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([UPI Paid],[UPI Attempts])",
+            "formatString": "0.00%",
+            "lineageTag": "af969053-5c34-447c-a258-ab56401091e6"
+          },
+          {
+            "name": "Mean UPI Latency",
+            "displayFolder": "Report",
+            "expression": "AVERAGE(fact_payment[response_time_ms])",
+            "formatString": "#,##0\" ms\"",
+            "lineageTag": "2c94943d-dc40-4b5a-9145-a3ec54690c2e"
+          },
+          {
+            "name": "Card Purchases",
+            "displayFolder": "Core",
+            "expression": "CALCULATE(SUM(fact_card_activity[transaction_amount]),fact_card_activity[transaction_type]=\"Purchase\",fact_card_activity[transaction_status]=\"Success\")",
+            "formatString": "#,##0",
+            "lineageTag": "3849c0e7-585a-4943-a827-1e88051d1fb9"
+          },
+          {
+            "name": "Raw Rows",
+            "displayFolder": "Core",
+            "expression": "SUM(data_quality_audit[source_row_count])",
+            "formatString": "#,##0",
+            "lineageTag": "79c2c903-9c05-4f13-8926-7b459198de32"
+          },
+          {
+            "name": "Excluded Rows",
+            "displayFolder": "Core",
+            "expression": "[Raw Rows] - [Accepted Rows]",
+            "formatString": "#,##0",
+            "lineageTag": "4a30be9f-bae6-44aa-a00e-86aece3a8f1a"
+          },
+          {
+            "name": "Accepted Rows",
+            "displayFolder": "Core",
+            "expression": "SUM(data_quality_audit[accepted_row_count])",
+            "formatString": "#,##0",
+            "lineageTag": "4aba34d6-5ccd-4237-939e-fe997df13de2"
+          },
+          {
+            "name": "Corrected Rows",
+            "displayFolder": "Core",
+            "expression": "SUM(data_quality_audit[corrected_row_count])",
+            "formatString": "#,##0",
+            "lineageTag": "1341e473-ba10-4253-bb35-86960d679a63"
+          },
+          {
+            "name": "Late Loan Count",
+            "displayFolder": "Core",
+            "expression": "VAR Cut = [Snapshot Date] RETURN CALCULATE(COUNTROWS(fact_risk), fact_risk[snapshot_date]=Cut, fact_risk[days_past_due]>0, fact_risk[closing_principal]>0)",
+            "formatString": "#,##0",
+            "lineageTag": "a0a68e60-2a8d-413b-ac54-f558482c9dda"
+          },
+          {
+            "name": "Rejections",
+            "displayFolder": "Core",
+            "expression": "CALCULATE([Applications],fact_application[application_status]=\"Rejected\")",
+            "formatString": "#,##0",
+            "lineageTag": "d92bed0b-60d2-4dd0-a8fd-368c4d7dacdc"
+          },
+          {
+            "name": "Home Share",
+            "displayFolder": "Report",
+            "expression": "DIVIDE(CALCULATE([Principal], KEEPFILTERS(dim_loan[loan_type]=\"Home\")),[Principal])",
+            "formatString": "0.0%",
+            "lineageTag": "c0c0f89d-effa-4bdf-b315-e1cfcf96eb2b"
+          },
+          {
+            "name": "Accounts",
+            "displayFolder": "Core",
+            "expression": "CALCULATE(COUNTROWS(fact_product),fact_product[product_family]=\"Bank account\")",
+            "formatString": "#,##0",
+            "lineageTag": "759ed10e-4cd3-4c10-8865-3432dc29fa70"
+          },
+          {
+            "name": "Cards",
+            "displayFolder": "Core",
+            "expression": "CALCULATE(COUNTROWS(fact_product),fact_product[product_family]=\"Credit card\")",
+            "formatString": "#,##0",
+            "lineageTag": "fca70d4b-fd67-4e05-9d93-d0f1093731bd"
+          },
+          {
+            "name": "Branches",
+            "displayFolder": "Core",
+            "expression": "COUNTROWS(dim_branch)",
+            "formatString": "#,##0",
+            "lineageTag": "235aa053-6e39-4c39-bb73-3ea61b38c271"
+          },
+          {
+            "name": "Clean Source Rows",
+            "displayFolder": "Core",
+            "expression": "[Accepted Rows]",
+            "formatString": "#,##0",
+            "lineageTag": "9459139d-40b2-4e46-87ac-da23513fa40b"
+          },
+          {
+            "name": "UPI Paid",
+            "displayFolder": "Core",
+            "expression": "CALCULATE([UPI Attempts],fact_payment[transaction_status]=\"Success\")",
+            "formatString": "#,##0",
+            "lineageTag": "b8b8c57d-b3c5-446b-96cc-cd22212ac936"
+          },
+          {
+            "name": "Application Mix",
+            "displayFolder": "Core",
+            "expression": "COUNTROWS(fact_application)",
+            "formatString": "#,##0",
+            "lineageTag": "77fe6a8b-deb4-45fe-ab29-5f6169570f8f"
+          },
+          {
+            "name": "Instalment Mix",
+            "displayFolder": "Core",
+            "expression": "COUNTROWS(fact_installment)",
+            "formatString": "#,##0",
+            "lineageTag": "0de9cb8d-5b0d-4e84-a183-e88fa9a66876"
+          },
+          {
+            "name": "Customer Mix",
+            "displayFolder": "Core",
+            "expression": "COUNTROWS(dim_customer)",
+            "formatString": "#,##0",
+            "lineageTag": "71ac8acc-d9d3-47c6-911c-99a4039520ff"
+          },
+          {
+            "name": "Loan Mix",
+            "displayFolder": "Core",
+            "expression": "COUNTROWS(fact_disbursement)",
+            "formatString": "#,##0",
+            "lineageTag": "bf7a4dc8-cab8-459e-97a4-a372496f1250"
+          },
+          {
+            "name": "Risk Mix",
+            "displayFolder": "Core",
+            "expression": "[Open Loans]",
+            "formatString": "#,##0",
+            "lineageTag": "91cb6cd7-026c-4b16-ba19-bf100dc1cda6"
+          },
+          {
+            "name": "Failure Mix",
+            "displayFolder": "Core",
+            "expression": "[UPI Failures]",
+            "formatString": "#,##0",
+            "lineageTag": "ef75fb3b-8927-4d4e-a7b3-36d17b50aeed"
+          },
+          {
+            "name": "Principal Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Principal],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "eeda9c6e-52e8-4712-8b39-9b8dd28580d3"
+          },
+          {
+            "name": "Principal L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Principal],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "b9eb713c-f041-4a3f-9a96-a3bdb9da294e"
+          },
+          {
+            "name": "91+ Principal Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([91+ Principal],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "482e41cd-d251-4bf0-ac57-40b54156e9b0"
+          },
+          {
+            "name": "91+ Principal L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([91+ Principal],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "dcaa07d7-9f93-400f-8f69-f2e08792c210"
+          },
+          {
+            "name": "Overdue EMIs Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Overdue EMIs],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "16d3a775-b663-4937-9c3f-aa59119e1e86"
+          },
+          {
+            "name": "Overdue EMIs L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Overdue EMIs],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "5e1843c6-6917-47d3-8f1b-1de87e5533bc"
+          },
+          {
+            "name": "Modelled Provision Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Modelled Provision],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "cf7676c4-b126-4427-9e1b-be3adc5ec6ed"
+          },
+          {
+            "name": "Modelled Provision L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Modelled Provision],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "5abad579-a3fe-4046-b096-bd5dedb0dc75"
+          },
+          {
+            "name": "Recovered INR Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Recovered INR],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "ac0cca8d-47a9-459f-a775-da05888c98e0"
+          },
+          {
+            "name": "Recovered INR L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Recovered INR],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "c5273d1c-1376-45f6-a547-3b7c15697ff2"
+          },
+          {
+            "name": "Scheduled INR Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Scheduled INR],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "6dee1cca-2a42-48f1-b2ed-5da2b497d60d"
+          },
+          {
+            "name": "Scheduled INR L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Scheduled INR],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "01335c62-2b51-4614-81d3-01959d5714c3"
+          },
+          {
+            "name": "Paid INR Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Paid INR],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "89c1bc76-a884-4510-8012-348a330d2c79"
+          },
+          {
+            "name": "Paid INR L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Paid INR],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "f7142fbc-c743-452d-b7a1-a8887c3359fe"
+          },
+          {
+            "name": "Card Purchases Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Card Purchases],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "108b55b9-c35c-4cd8-99b0-0d9bb5d99646"
+          },
+          {
+            "name": "Card Purchases L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Card Purchases],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "6120b8e0-0419-402d-a091-9969b58d54df"
+          },
+          {
+            "name": "Disbursed INR Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Disbursed INR],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "6c5d7f9f-c6c3-415f-b099-7cdf2bdb7221"
+          },
+          {
+            "name": "Disbursed INR L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Disbursed INR],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "261890de-8abe-41be-8412-4961fe7709a5"
+          },
+          {
+            "name": "Successful Bank Value Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Successful Bank Value],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "ccea146b-47db-4ed4-a095-c3bdd54724aa"
+          },
+          {
+            "name": "Successful Bank Value L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Successful Bank Value],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "42ed84b1-18fb-4d5e-b723-f28af844da53"
+          },
+          {
+            "name": "Snapshot Arrears Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Snapshot Arrears],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "ad6f76d5-2bda-4b3a-9700-9d967a2a2f1f"
+          },
+          {
+            "name": "Snapshot Arrears L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Snapshot Arrears],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "4623ed82-1fef-491a-9bac-acc8d444c326"
+          },
+          {
+            "name": "Mean Open Balance Cr",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Mean Open Balance],10000000)",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "4c77c3a4-a14b-49af-87bb-311a39e067d8"
+          },
+          {
+            "name": "Mean Open Balance L",
+            "displayFolder": "Report",
+            "expression": "DIVIDE([Mean Open Balance],100000)",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "32ade902-133c-4d5e-a278-4e878da26d75"
+          },
+          {
+            "name": "Principal Cr Trend",
+            "displayFolder": "Report",
+            "expression": "VAR Cutoff = CALCULATE(MAX(fact_risk[snapshot_date]), ALLSELECTED(dim_date)) RETURN IF(NOT ISBLANK(Cutoff) && MAX(dim_date[calendar_date]) > EOMONTH(Cutoff, -12) && MIN(dim_date[calendar_date]) <= Cutoff, [Principal Cr])",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "20fbb8b2-12bd-4242-9f2a-299e8f04d1ff"
+          },
+          {
+            "name": "91+ Share Trend",
+            "displayFolder": "Report",
+            "expression": "VAR Cutoff = CALCULATE(MAX(fact_risk[snapshot_date]), ALLSELECTED(dim_date)) RETURN IF(NOT ISBLANK(Cutoff) && MAX(dim_date[calendar_date]) > EOMONTH(Cutoff, -12) && MIN(dim_date[calendar_date]) <= Cutoff, [91+ Share])",
+            "formatString": "0.0%",
+            "lineageTag": "7a26c7ca-056a-423e-a37f-ee562f09a23f"
+          },
+          {
+            "name": "Disbursed INR Cr Trend",
+            "displayFolder": "Report",
+            "expression": "VAR Cutoff = CALCULATE(MAX(fact_disbursement[disbursement_date]), ALLSELECTED(dim_date)) RETURN IF(NOT ISBLANK(Cutoff) && MAX(dim_date[calendar_date]) > EOMONTH(Cutoff, -12) && MIN(dim_date[calendar_date]) <= Cutoff, [Disbursed INR Cr])",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "28a741f9-1787-4ef6-acf1-577c2dc41ab2"
+          },
+          {
+            "name": "On Time Rate Trend",
+            "displayFolder": "Report",
+            "expression": "VAR Cutoff = CALCULATE(MAX(fact_installment[due_date]), ALLSELECTED(dim_date)) RETURN IF(NOT ISBLANK(Cutoff) && MAX(dim_date[calendar_date]) > EOMONTH(Cutoff, -12) && MIN(dim_date[calendar_date]) <= Cutoff, [On Time Rate])",
+            "formatString": "0.0%",
+            "lineageTag": "329ec753-dcc6-4967-92b4-5f822a64f612"
+          },
+          {
+            "name": "Approval Rate Trend",
+            "displayFolder": "Report",
+            "expression": "VAR Cutoff = CALCULATE(MAX(fact_application[application_day]), ALLSELECTED(dim_date)) RETURN IF(NOT ISBLANK(Cutoff) && MAX(dim_date[calendar_date]) > EOMONTH(Cutoff, -12) && MIN(dim_date[calendar_date]) <= Cutoff, [Approval Rate])",
+            "formatString": "0.0%",
+            "lineageTag": "92f799bf-19e7-4f59-a02f-43a0b34fe6fd"
+          },
+          {
+            "name": "Successful Bank Value Cr Trend",
+            "displayFolder": "Report",
+            "expression": "VAR Cutoff = CALCULATE(MAX(fact_payment[payment_day]), ALLSELECTED(dim_date)) RETURN IF(NOT ISBLANK(Cutoff) && MAX(dim_date[calendar_date]) > EOMONTH(Cutoff, -12) && MIN(dim_date[calendar_date]) <= Cutoff, [Successful Bank Value Cr])",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "26127fdc-1698-4c6c-b914-2bfeffe4819e"
+          },
+          {
+            "name": "Recent EMIs",
+            "displayFolder": "Core",
+            "expression": "VAR Cutoff = CALCULATE(MAX(fact_installment[due_date]), ALLSELECTED(dim_date)) RETURN IF(NOT ISBLANK(Cutoff) && MAX(dim_date[calendar_date]) > EOMONTH(Cutoff, -5) && MIN(dim_date[calendar_date]) <= Cutoff, [Instalments Due])",
+            "formatString": "#,##0",
+            "lineageTag": "23fc8367-6d94-4c52-b72e-2536a9b0843d"
+          },
+          {
+            "name": "Recent Scheduled INR Cr",
+            "displayFolder": "Report",
+            "expression": "IF([Recent EMIs]>0,[Scheduled INR Cr])",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "9591a021-38d4-4123-8345-ba959f6433c0"
+          },
+          {
+            "name": "Recent Paid INR Cr",
+            "displayFolder": "Report",
+            "expression": "IF([Recent EMIs]>0,[Paid INR Cr])",
+            "formatString": "\"₹\"#,##0.00\" Cr\"",
+            "lineageTag": "b7941ba8-e3ec-4368-ba01-4ce2679f2f7f"
+          },
+          {
+            "name": "Recent Overdue EMIs L",
+            "displayFolder": "Report",
+            "expression": "IF([Recent EMIs]>0,[Overdue EMIs L])",
+            "formatString": "\"₹\"#,##0.00\" L\"",
+            "lineageTag": "1fda347e-cdc5-4b9a-bbc2-b85c61325f3f"
+          },
+          {
+            "name": "Loan reporting date",
+            "expression": "\"Loan snapshot  |  \" & FORMAT([Snapshot Date],\"dd MMM yyyy\")"
+          },
+          {
+            "name": "Portfolio scope",
+            "expression": "FORMAT([Customers],\"#,0\") & \" customers across \" & FORMAT([Branches],\"#,0\") & \" branches\""
+          },
+          {
+            "name": "Ledger through",
+            "expression": "\"Ledger through \" & FORMAT(MAX(fact_payment[payment_day]),\"dd MMM yyyy\")"
+          },
+          {
+            "name": "Audit availability",
+            "expression": "IF(ISBLANK([Raw Rows]),\"Audit pending\",\"Removed or isolated\")"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "data_quality_audit",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  DB = Sql.Database(\"your-sql-server.database.windows.net\",\"banking360_db\"),",
+                "  Entry = DB{[Schema=\"dbo\",Item=\"pipeline_volume_audit\"]}?,",
+                "  History = if Entry = null then null else Table.Buffer(Entry[Data]),",
+                "  NoEmpty = if History = null then #table({\"source_file_name\",\"source_row_count\",\"accepted_row_count\",\"duplicate_count\",\"quarantined_row_count\",\"corrected_row_count\"}, {}) else Table.SelectRows(History, each [run_stamp] = List.Max(History[run_stamp])),",
+                "  Typed = Table.TransformColumnTypes(NoEmpty, {{\"source_file_name\", type text}, {\"source_row_count\", Int64.Type}, {\"duplicate_count\", Int64.Type}, {\"quarantined_row_count\", Int64.Type}, {\"corrected_row_count\", Int64.Type}, {\"accepted_row_count\", Int64.Type}}, \"en-US\")",
+                "in",
+                "  Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
