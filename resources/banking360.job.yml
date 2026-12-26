@@ -43,3 +43,9 @@ resources:
             - task_key: kpi_validation
           notebook_task:
             notebook_path: ../notebooks/04_azure_sql_production.ipynb
+
+        - task_key: volume_audit
+          depends_on:
+            - task_key: azure_sql_publishing
+          notebook_task:
+            notebook_path: ../notebooks/05_volume_audit.py
